@@ -1,0 +1,5 @@
+2026-12-12 01:39:11,030 - INFO - Starting Serenity Lotus Spa Telegram Bot with SQLite Persistent Memory...
+2026-12-12 01:45:55,469 - INFO - Received message from 6816452210: Hi
+2026-12-12 01:45:56,072 - ERROR - Gemini API error: HTTP Error 404: Not Found
+2026-12-12 01:46:05,149 - INFO - Received message from 6816452210: I need a service
+2026-12-12 01:46:05,557 - ERROR - Gemini API error: HTTP Error 404: Not Found
